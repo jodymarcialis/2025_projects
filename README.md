@@ -1,4 +1,7 @@
 # 2025_projects
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
 Un site web statique codé pour montrer quelques projets et garder l'habitude de programmer. 
 Puisqu'il est statique, il ne suit aucun framework, n'est pas responsive (l'affichage est correct uniquement sur ordinateur), n'a ni mentions légales, ni cookies, ni sitemap. Les éléments manquants seront rajoutés dans de futur projets web.
