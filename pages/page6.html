@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="../style.css">
+        <link rel="icon" type="image/x-icon" href="../icones/snake.png">
+        <title>Projets python</title>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li class="navHeaderTitle">Divers projets en python</li>
+                    <li><img class="nav_icons" src="../icones/home.png" alt="placeholer_image"><a href="../index.html"> Home</a></li>
+                    <li><img class="nav_icons" src="../icones/coding.png" alt="placeholer_image"><a href="projects.html"> Projects</a></li>
+                    <li><img class="nav_icons" src="../icones/technical-support.png" alt="placeholer_image"><a href="sources.html"> Open-source</a></li>
+                </ul>
+                </nav>
+        </header>
+
+        <div id="mySidebar" class="sidebar">
+          <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+          <a style="color:white;">Projets en python</a>
+          <a href="#platformerPy">Jeu de plateforme en 2D</a>
+          <a href="#LecteurMP3">Lecteur MP3</a>
+          <a href="#ConverterPDF">Convertisseur PDF</a>
+          <a href="#projet4">projet 4</a>
+          <a href="#projet15">projet 5</a>
+        </div>
+
+        <button id="openbtn" onclick="openNav()">☰</button>
+
+        <!--Bouton pour remonter en haut de la page-->
+        <div id="backToTopBtn" onclick="totop()">
+            <img src="../icones/upArrow.png" alt=""/>
+        </div>
+        
+        <article>
+            <section>
+                <h1>Divers projets en Python</h1>
+                <p>Cette page consiste en un regroupement de deux petits et un (relativement) plus gros projets en python. </p>
+
+
+                <h2 id="platformerPy"> Jeu de plateforme en 2D</h2>
+                <p>Un jeu platformer avec système de menu d'accueil, et plusieurs niveaux (ici "route") que l'on peut choisir. Les images et assets présentés ici sont des placeholder le temps de créer un jeu à part entière.</p>
+                <div style="display:flex; margin-bottom:20px;">
+                    <img class="projectScreenshot" src="../Resources/resPlatformerPython/PlatformerPythonScreenshots/mainScreen.PNG" alt="placeholderImage"/>
+                    <img class="projectScreenshot" src="../Resources/resPlatformerPython/PlatformerPythonScreenshots/selectPlayer.PNG" alt="placeholderImage"/>
+                </div>
+
+                <div style="display:flex; margin-bottom:20px;">
+                    <img class="projectScreenshot" src="../Resources/resPlatformerPython/PlatformerPythonScreenshots/selectRoute.PNG" alt="placeholderImage"/>
+                    <img class="projectScreenshot" src="../Resources/resPlatformerPython/PlatformerPythonScreenshots/levelTest.PNG" alt="placeholderImage"/>
+                </div>
+
+                <video class="embeddedVideo" width="320" height="240" controls>
+                    <source src="../Resources/resPlatformerPython/2025-11-17 19-19-56.mkv" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+            
+                <h2 id="LecteurMP3"> Lecteur MP3</h2>
+                <p>Une interface permettant de sélectionner un dossier contenant des fichiers .mp3, et de les lire, pauser, reprendre ou arrêter.</p>
+                <img class="projectScreenshot" src="../Resources/PythonMusicPlayer.png" alt="capture d'écran du lecteur mp3"/>
+
+            
+                <h2 id="ConverterPDF"> Convertisseur en fichier PDF</h2>
+                <p>Projet assez personnel, par désir de regrouper des images de plusieurs e-comic téléchargées au cours du temps en fichiers pdf, mais sans passer par des convertisseurs en ligne.</p>
+                <img class="projectScreenshot" src="../Resources/pdfConverter.png" alt="logiciel convertisseur pdf"/>
+                <img class="projectScreenshot" src="../Resources/pdfConverterDone.png" alt="le convertisseur une fois la conversion finie"/>
+
+            
+                <!--
+                <h1 id="#download">Téléchargements</h1>
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Projet</th>
+                            <th scope="col">Version</th>
+                            <th scope="col">OS supportés</th>
+                            <th scope="col">Lien de téléchargement</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Jeu de plateforme 2D</th>
+                            <td>1.0</td>
+                            <td>Windows, TBA</td>
+                            <td><a href="#">Download</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Lecteur MP3</th>
+                            <td>1.0</td>
+                            <td>Windows, TBA</td>
+                            <td><a href="#">TDownload</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Convertisseur PDF</th>
+                            <td>1.0</td>
+                            <td>Windows, TBA</td>
+                            <td><a href="#">Download</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+                -->
+            </section>
+        </article>
+
+        
+
+        <footer id="footer">
+            <div class="footer_content"> 
+                <p> Author: MARCIALIS Jody, 2025 || </p>
+                <p> <a href="mailto:jodymarcialis@live.fr"  target="_blank">jodymarcialis@live.fr</a>  || </p>
+                <p> Replit : <a href="https://replit.com/@Folbird"  target="_blank"> DyMrcls</a>  || </p>
+                <p> GitHub : <a href="https://github.com/jodymarcialis"  target="_blank"> jodymarcialis</a>  || </p>
+                <p> LinkedIn : <a href="https://www.linkedin.com/in/jody-marcialis-b49851385/"  target="_blank"> Jody Marcialis</a>  || </p>
+            </div>
+        </footer>
+
+    
+    <script src="../script.js"></script>
+
+    </body>
+</html> 

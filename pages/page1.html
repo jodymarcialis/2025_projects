@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="../style.css">
+        <link rel="icon" type="image/x-icon" href="../icones/game-controller-svgrepo-com.svg">
+        <title>Platformer en Java</title>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li class="navHeaderTitle">Projet de platformer en Java</li>
+                    <li><img class="nav_icons" src="../icones/home.png" alt="placeholer_image"><a href="../index.html"> Home</a></li>
+                    <li><img class="nav_icons" src="../icones/coding.png" alt="placeholer_image"><a href="projects.html"> Projects</a></li>
+                    <li><img class="nav_icons" src="../icones/technical-support.png" alt="placeholer_image"><a href="sources.html"> Open-source</a></li>
+                </ul>
+                </nav>
+        </header>
+
+        <div id="mySidebar" class="sidebar">
+          <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+          <a style="color:white;">Jeu de plateforme en 2D</a>
+          <a href="#Description">Description</a>
+          <a href="#Gallerie">Gallerie</a>
+        </div>
+
+        <button id="openbtn" onclick="openNav()">☰</button>
+
+        <!--Bouton pour remonter en haut de la page-->
+        <div id="backToTopBtn" onclick="totop()">
+            <img src="../icones/upArrow.png" alt=""/>
+        </div>
+        
+
+        <section>
+            <h1 id="Description">Jeu de platformer 2D en Java</h1>
+            <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi lorem ligula, rutrum eu enim eget, consectetur gravida turpis. Praesent nec dignissim lacus. Donec erat libero, egestas eu efficitur non, imperdiet eu lacus. Suspendisse maximus nunc vel ligula dapibus, sit amet suscipit odio mattis. Pellentesque non ex venenatis, pellentesque sem id, blandit quam. Integer sit amet aliquet lacus. Integer gravida velit a quam porttitor, vel finibus ligula viverra. Duis in blandit neque. Donec imperdiet vestibulum nisl eu interdum. Ut nulla nisl, vehicula vitae dolor sit amet, porta sagittis nibh. Vivamus a sem eu dolor egestas suscipit. Donec bibendum arcu id velit molestie suscipit. Proin elementum, orci in semper laoreet, libero augue volutpat turpis, id tempor leo lacus vitae ligula. Sed sed nunc ac lorem rhoncus pellentesque. Donec scelerisque sagittis tellus nec vehicula. </p>
+            <p>Nulla condimentum tempor dui vel malesuada. Donec egestas justo ut nulla molestie sagittis. Donec erat neque, facilisis ac metus at, pellentesque facilisis leo. Sed quis neque tristique, dictum est id, rutrum erat. Vestibulum risus elit, lacinia ut quam sit amet, elementum condimentum lectus. Proin et tincidunt neque. Ut iaculis ligula et lobortis malesuada. </p>
+            <p>Nam ultricies, mi ac ultrices vehicula, ligula mauris tristique justo, sagittis facilisis mi diam in massa. Nulla ullamcorper dui nec ex consequat scelerisque. Nulla laoreet faucibus mi, vel viverra orci volutpat quis. Etiam eget ex tortor. Curabitur sagittis turpis vitae gravida suscipit. In interdum convallis justo quis hendrerit. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Maecenas eget tortor in diam scelerisque ornare id in elit. Nunc ante mi, porttitor eu aliquet sit amet, tincidunt vel nisi. In hac habitasse platea dictumst. In velit nunc, lacinia vel finibus sit amet, aliquam id turpis. </p>
+
+
+            <h1 id="Gallerie">Gallerie</h1>
+            
+            <img class="projectScreenshot" src="../Resources/Platformer/NameEntry_WIP.png" alt="ébauche d'écran de saisie de nom/pseudo"/>
+            <img class="projectScreenshot" src="../Resources/Platformer/HowToPlay.png" alt="écran indiquant les commandes de jeu"/>
+            <img class="projectScreenshot" src="../Resources/Platformer/SoundMode.png" alt="écran de mode sonore"/>
+            <img class="projectScreenshot" src="../Resources/Platformer/WIP_Level1.png" alt="écran de progrès des niveaux"/>
+            <img class="projectScreenshot" src="../Resources/Platformer/NPC_speak_DialogueBox.png" alt="boîte de dialogue avec PNJ"/>
+
+            <br>
+            <video class="embeddedVideo" controls>
+                <source src="../Resources/Platformer/PlatformerDemo.mkv" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <!--
+            <h1 id="download">Téléchargements</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Version</th>
+                        <th scope="col">Modifications</th>
+                        <th scope="col">OS supportés</th>
+                        <th scope="col">Lien de téléchargement</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">1.3</th>
+                        <td>Version complète du jeu, avec fichier exécutable/compressé au format .jar</td>
+                        <td>Windows/Mac/Linux</td>
+                        <td>Download</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">1.2</th>
+                        <td>Personnalisation des sprites d'entités, et des fonds et effets sonores</td>
+                        <td>Windows/Mac/Linux</td>
+                        <td>Download</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">1.1</th>
+                        <td>Rajout de système de PNJ, dialogues, menu de pause, système de mode sonore, "comment jouer", etc.</td>
+                        <td>Windows/Mac/Linux</td>
+                        <td>Download</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">1.0</th>
+                        <td>Base d'un jeu de plateforme, avec système de menu d'accueil</td>
+                        <td>Windows/Mac/Linux</td>
+                        <td><a href="https://github.com/foreignguymike/legacyYTtutorials/tree/master/dragontale">Download</a></td>
+                    </tr>
+                </tbody>
+            </table>
+            -->
+        </section>
+
+        <footer id="footer">
+            <div class="footer_content"> 
+                <p> Author: MARCIALIS Jody, 2025 || </p>
+                <p> <a href="mailto:jodymarcialis@live.fr"  target="_blank">jodymarcialis@live.fr</a>  || </p>
+                <p> Replit : <a href="https://replit.com/@Folbird"  target="_blank"> DyMrcls</a>  || </p>
+                <p> GitHub : <a href="https://github.com/jodymarcialis"  target="_blank"> jodymarcialis</a>  || </p>
+                <p> LinkedIn : <a href="https://www.linkedin.com/in/jody-marcialis-b49851385/"  target="_blank"> Jody Marcialis</a>  || </p>
+            </div>
+        </footer>
+
+    <script src="../script.js"></script>
+
+    </body>
+</html> 

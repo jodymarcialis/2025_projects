@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="../style.css">
+        <link rel="icon" type="image/x-icon" href="../icones/coffee-svgrepo-com.svg">
+        <title>Petits projets en Java</title>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li class="navHeaderTitle">Divers projets en Java</li>
+                    <li><img class="nav_icons" src="../icones/home.png" alt="placeholer_image"><a href="../index.html"> Home</a></li>
+                    <li><img class="nav_icons" src="../icones/coding.png" alt="placeholer_image"><a href="projects.html"> Projects</a></li>
+                    <li><img class="nav_icons" src="../icones/technical-support.png" alt="placeholer_image"><a href="sources.html"> Open-source</a></li>
+                </ul>
+                </nav>
+        </header>
+
+        <div id="mySidebar" class="sidebar">
+          <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+          <a style="color:white;">Projets en Java</a>
+          <a href="#NameEntry">NameEntry</a>
+          <a href="#ScreenSaver">Economiseur d'écran</a>
+          <a href="#TextEditor">Editeur de texte simple</a>
+          <a href="#LoginSystem">Système de connexion</a>
+        </div>
+
+        <button id="openbtn" onclick="openNav()">☰</button>
+
+        <!--Bouton pour remonter en haut de la page-->
+        <div id="backToTopBtn" onclick="totop()">
+            <img src="../icones/upArrow.png" alt=""/>
+        </div>
+
+        
+
+        <section>
+            <h1><img class="title_icons" src="../icones/coffee-svgrepo-com.svg"/> Petits projets en Java</h1>
+            <p> Désir de créer de petits logiciels/développer mes capacités en conception de logiciels. Ces projets sont simples, et donc regroupés sur une même page. Les sources et tutoriels utilisés peuvent être consultés <a href="sources.html">ici</a>.</p>
+
+
+        
+            <h1 id="NameEntry">NameEntry</h1>
+            <p>Voici un premier vrai logiciel conçu sans tutoriel extérieur, qui fut motivé par le fait de recréer les systèmes de saisie de pseudos dans les jeux de la saga Castlevania, plus précisément les opus sortis sur Nintendo DS.</p>
+            <img class="projectScreenshot" src="../Resources/NameEntry0.png" alt="NameEntryImg">
+
+            <h1 id="ScreenSaver">Economiseur d'écran</h1>
+            <p> </p>
+            <img class="projectScreenshot" src="../Resources/screensaverOvals.png" alt="économiseur d'écran avec formes ovales">
+            <img class="projectScreenshot" src="../Resources/screensaverJavaCup.png" alt="économiseur d'écran avec image rebondissante">
+            
+            <video class="embeddedVideo" width="320" height="240" controls>
+                <source src="../Resources/OvalsThatAreMoving.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <video class="embeddedVideo" width="320" height="240" controls>
+                <source src="../Resources/JavaCupBouncing.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+        
+            <h1 id="TextEditor">Editeur de texte</h1>
+            <p>Programmé en Mai dans l'attente de résultats d'examens, c'est le remier "vrai" logiciel interractif conçu.</p>
+            <img class="projectScreenshot" src="../Resources/textEditor_HelloWorld.png" alt="Text Editor image"/>
+        
+            <h1 id="LoginSystem">Système de connexion</h1>
+            <p>Un projet conçu pour se familiariser avec le GUI SWING, programmé avec le tutoriel de Bro Code sur Youtube.</p>
+            <img class="projectScreenshot" src="../Resources/Login.png" alt="Login image"/>
+            <img class="projectScreenshot" src="../Resources/LogedIn.png" alt="Loged in image"/>
+        
+
+        </section>
+        
+
+        <footer id="footer">
+            <div class="footer_content"> 
+                <p> Author: MARCIALIS Jody, 2025 || </p>
+                <p> <a href="mailto:jodymarcialis@live.fr"  target="_blank">jodymarcialis@live.fr</a>  || </p>
+                <p> Replit : <a href="https://replit.com/@Folbird"  target="_blank"> DyMrcls</a>  || </p>
+                <p> GitHub : <a href="https://github.com/jodymarcialis"  target="_blank"> jodymarcialis</a>  || </p>
+                <p> LinkedIn : <a href="https://www.linkedin.com/in/jody-marcialis-b49851385/"  target="_blank"> Jody Marcialis</a>  || </p>
+            </div>
+        </footer>
+
+    
+    <script src="../script.js"></script>
+
+    </body>
+</html> 

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="../style.css">
+        <link rel="icon" type="image/x-icon" href="../icones/network-wired-svgrepo-com.svg">
+        <title>Serveurs</title>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li class="navHeaderTitle">Divers projets de serveurs</li>
+                    <li><img class="nav_icons" src="../icones/home.png" alt="placeholer_image"><a href="../index.html">Home</a></li>
+                    <li><img class="nav_icons" src="../icones/coding.png" alt="placeholer_image"><a href="projects.html"> Projects </a></li>
+                    <li><img class="nav_icons" src="../icones/technical-support.png" alt="placeholer_image"><a href="sources.html"> Open-source</a></li>
+                </ul>
+            </nav>
+        </header>
+
+
+        <div id="mySidebar" class="sidebar">
+          <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
+          <a style="color:white;">Serveurs DIY</a>
+          <a href="#NAS">NAS domestique</a>
+          <a href="#WebServer">Serveur web</a>
+          <a href="#homemediaplayer">Home Media Player</a>
+          <a href="#footer">Contact</a>
+        </div>
+
+        <button id="openbtn" onclick="openNav()">☰</button>
+
+        <!--Bouton pour remonter en haut de la page-->
+        <div id="backToTopBtn" onclick="totop()">
+            <img src="../icones/upArrow.png" alt=""/>
+        </div>
+
+        <section>
+            <h1 id="heading">Plusieurs serveurs faits maison</h1>
+            <p>En farfouillant un peu sur Youtube et Reddit, l'idée de réaliser un HomeLab me vient en tête. Ayant quelques ordinateurs relativement vieux sous la main, cela me permet de leur donner une seconde vie. 
+            <br>Les serveurs déployés à ce jour sont un NAS, un serveur web, et un HomeMediaPlayer (même si je sais que ce n'est pas considéré comme un serveur à part entière, il entre dans la catégorie "seconde main"). D'autres serveurs pourront éventuellement voir le jour, à fur et à mesure que mon niveau scolaire et mes connaissances augmenteront.</p>
+
+            
+            <h1 id="NAS">NAS domestique</h1>
+            <img class="projectScreenshot" src="../Resources/TrueNas_info.png" alt="Dashboard du NAS">
+            <img class="projectScreenshot" src="../Resources/TrueNas_dashboard.png" alt="Dashboard du NAS">
+
+
+            
+            <h1 id="WebServer">Serveur web</h1>
+            <p>Coder des sites web m'a plu pendant mes années lycée, c'est donc assez naturellement que l'idée d'en héberger sur un serveur m'est venu en tête. Cependant, le disque contenant le serveur a été formaté, donc il faudra attendre un peu avant de revoir un serveur indépendant.. En attendant, Github semble être une bonne option pour l'hébergement.</p>
+            <img class="projectScreenshot" src="../Resources/FunctionningServerScreenshot.png" alt="Capture d'écran de page de test">
+            <img class="projectScreenshot" src="../Resources/ErrorPage_nginxNoVersion.png" alt="Capture de page d'erreur 404">
+
+
+            <h1 id="homemediaplayer">Home Media Player</h1>
+            <p>Dans la suite logique du "self-hosting" vient le Home Media Player. Quelques films en version numérique traînaient sur un vieux disque-dur, et un PC relativement vieux ("relativement".. hum, la mémoire est de type DDR2) était sous la main. Une clé USB bootable plus tard, un PC considéré comme lent a maintenant une seconde vie.</p>
+            <img class="projectScreenshot" src="../Resources/HomeMediaPlayer_bootloader.jpg" alt="Bootloader de libreElec">
+            
+            <img class="projectScreenshot" src="../Resources/HomeMediaPlayer_homeScreen.jpg" alt="écran d'accueil de libreElec">
+
+        </section>
+
+
+        <footer id="footer">
+            <div class="footer_content"> 
+                <p> Author: MARCIALIS Jody, 2025 || </p>
+                <p> <a href="mailto:jodymarcialis@live.fr"  target="_blank">jodymarcialis@live.fr</a>  || </p>
+                <p> Replit : <a href="https://replit.com/@Folbird"  target="_blank"> DyMrcls</a>  || </p>
+                <p> GitHub : <a href="https://github.com/jodymarcialis"  target="_blank"> jodymarcialis</a>  || </p>
+                <p> LinkedIn : <a href="https://www.linkedin.com/in/jody-marcialis-b49851385/"  target="_blank"> Jody Marcialis</a>  || </p>
+            </div>
+        </footer>
+
+    </body>
+    <script src="../script.js"></script>
+</html> 
