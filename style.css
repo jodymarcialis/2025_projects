@@ -1,0 +1,278 @@
+body {
+  /* background-color: powderblue; */
+  background-image: url('Resources/background.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-attachment: fixed;
+  overflow-x:hidden;
+  color:white;
+}
+
+/* quand on sélectionne du texte, la couleur change (du bleu et blanc habituel) */
+::selection{
+  background-color : #FFFFFF; /* FE895E99 */
+  color : #fff;
+}
+
+a::selection {
+  color: #CD6889;
+  text-decoration: none;
+}
+
+/* les liens ont une couleur*/
+a {
+  color: #0000ff; /* rgb(172, 104, 104)   ||  #0000FF*/
+  text-decoration: none;
+}
+
+/* au survol, les liens changent de couleur et sont sulrignés */
+a:hover {
+  color: #F8F8FF;
+}
+
+/* Setting a display for the index boxes*/
+.box_div{
+    display: block;
+    border-width : 0 0 0 8px;
+    background-color:#e9967a; /* red */
+    margin: 15px 515px 15px 25px;
+}
+
+button {
+  border: none;
+  color: black;
+  background-color:transparent;
+  /* padding: 16px 32px; */ 
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  /* font-size: 16px; */
+  margin: 4px 2px;
+  cursor: pointer;
+
+  /* moving the button to the left-hand corner of the page*/
+  left: 1250px;
+
+  /* Making it stick on the page */
+  position: sticky;
+  top:0;
+
+  max-width:50px;
+  border-radius:50%;
+}
+
+footer {
+  text-align: center;
+  padding: 3px;
+  background-color: DarkSalmon;
+  color: white;
+  display: flex;
+}
+
+a{
+    color:white;
+}
+
+a:hover{
+    color:white;
+    text-decoration:none;
+    cursor:pointer;
+}
+
+/* Setting horizontally the content of the footer and spacing it*/
+.footer_content{
+    display:inline-flex;
+    padding-right: 25px;
+}
+
+
+header {
+  background-color: DarkSalmon; 
+  display: flex;
+}
+
+h1 {
+  color: white;
+  padding-left:50px;
+}
+
+img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.img_div{
+    max-width:500px;
+    /* width: 230%; */
+    margin: 15px 50px 15px 25px;
+    padding-top: 25px;
+}
+
+li {
+  display: inline;
+}
+
+/* displaying the elements in the center of the page, and vertically */
+#main_box{
+    vertical-align: middle;
+    justify-content: center;
+    padding-left: 50px;
+}
+
+/* J'enlève les puces de la nav */
+nav ul {
+  list-style-type: none;
+}
+
+nav ul::after {
+  content:"";
+  display: table;
+  clear: both;
+}
+
+nav > ul li:hover #sous {
+  display: block;
+  z-index: 1000;
+  color: #333;
+  text-decoration: none /* underline dotted #CB9DAE99 */;
+}
+
+p{
+  text-shadow: 2px 2px 5px black;  
+  padding-left:50px;
+}
+
+h2{
+      padding-left:50px;
+}
+
+section{
+    border: 50%;
+    background-color: rgba(64, 64, 64,0.7);
+}
+
+strong{
+    color: red; /*#e97a96;*/
+    text-shadow: 1px 1px black;
+}
+
+
+
+/* Setting the nav icons to a proper size */
+.nav_icons{
+    padding-left:25px;
+    max-width:24px;
+}
+
+/* Setting a horizontal display for the index box text*/
+.text_div{
+    display: block;
+    padding-left: 25px;
+    padding-bottom: 10px;
+    padding-right:25px;
+}
+
+.title_icons{
+    padding-left:25px;
+    max-width:64px;
+}
+
+.projectScreenshot{
+    width: 45%;
+    height:45%;
+    padding-left:45px;
+}
+
+
+/* */
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #e9967a99;
+  overflow-x: hidden;
+  transition: 0.5s;
+  padding-top: 60px; 
+}
+
+.sidebar a {
+  padding: 8px 8px 8px 32px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #303030;
+  display: block;
+  transition: 0.3s;
+  text-shadow: 1px 1px white;
+}
+
+.sidebar a:hover {
+  color: #f1f1f1;
+}
+
+.sidebar .closebtn {
+  position: absolute;
+  top: 0;
+  right: 25px;
+  font-size: 36px;
+  margin-left: 50px;
+}
+
+.sourceThumbnail{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width:75%;
+    height:75%;
+}
+
+.embeddedVideo{
+    width: 85%;
+    height:85%;
+    padding-left:45px;
+}
+
+
+table, th, td {
+  border: 2px solid;
+  border-collapse: collapse;
+}
+
+#openbtn {
+  font-size: 20px;
+  cursor: pointer;
+  background-color: transparent;
+  color: grey;
+  padding: 10px 15px;
+  border: none;
+
+  left:0;
+}
+
+#openbtn:hover {
+  background-color: #444;
+}
+
+
+#backToTopBtn{
+  background-color:transparent;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  margin: 4px 2px;
+  cursor: pointer;
+  top:500px;
+  padding-left:95%;
+
+  /* Making it stick on the page */
+  position: sticky;
+    
+  width: 20px;
+  height: 20px;
+
+  top:0;
+  right:0;
+}
